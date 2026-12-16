@@ -2,7 +2,7 @@
 
 Embedded software engineer. I write firmware close to the hardware: bootloaders, BSPs, RTOS kernels and register-level drivers.
 
-- 🛩️ **1.5 years at Honeywell** (including a six-month internship) on **DO-178C DAL A** avionics firmware for ARM Cortex-R, PowerPC and TriCore: secure boot, MPU/MMU memory protection, power-on self-tests and JTAG/SWD debugging
+- 🛩️ **1.5 years at Honeywell** (including a six-month internship) on firmware for ARM Cortex-R, PowerPC and TriCore: secure boot, MPU/MMU memory protection, power-on self-tests and JTAG/SWD debugging
 - 🎓 **M.S. in Electrical and Computer Engineering**, University of Massachusetts Amherst
 - 🏅 Honeywell Bronze Award for excellent contribution
 
